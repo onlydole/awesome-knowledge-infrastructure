@@ -200,6 +200,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [Readwise](https://readwise.io) - A service that syncs and resurfaces your highlights from books, articles, and more.
 - [Hypothesis](https://github.com/hypothesis/h) - An open source tool for annotating and discussing any web page or PDF.
 - [Wallabag](https://github.com/wallabag/wallabag) - A self-hostable, open source read-it-later application that saves and archives articles.
+- [Cotton for Independent Researchers](https://www.heycotton.app/for/independent-researchers) - Chrome extension that keeps every quote with its page link and date, writes up open tabs on one subject into a notebook, and brings back highlights when you return.
 - [Karakeep](https://github.com/karakeep-app/karakeep) - An open source, self-hostable bookmarking app (formerly Hoarder) with AI tagging and full-text search.
 
 ## Learning and Community
