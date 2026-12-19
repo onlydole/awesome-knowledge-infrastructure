@@ -46,7 +46,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 
 - [Obsidian](https://obsidian.md) - A local-first, Markdown-based knowledge base built on a graph of linked notes.
 - [Logseq](https://github.com/logseq/logseq) - A privacy-first, open source outliner for networked note-taking and tasks.
-- [LocArk](https://locark.com/) - A local-first personal workspace for free Markdown notes, password records and Inbox, with optional Pro for creating kanban boards and mind maps.
+- [LocArk](https://locark.com/) - A local-first workspace for Markdown notes and saved passwords, with optional kanban boards and mind maps.
 - [SiYuan](https://github.com/siyuan-note/siyuan) - A self-hosted, block-based personal knowledge management system.
 - [Joplin](https://github.com/laurent22/joplin) - An open source note and to-do app with end-to-end encryption and sync.
 - [Anytype](https://github.com/anyproto/anytype-ts) - A local-first, end-to-end encrypted workspace built on an object graph you fully own.
@@ -56,8 +56,8 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [Org-roam](https://github.com/org-roam/org-roam) - A plain-text knowledge management system for Emacs Org-mode built on the Zettelkasten method.
 - [Notion](https://www.notion.com) - An all-in-one workspace combining notes, docs, wikis, and databases.
 - [Roam Research](https://roamresearch.com) - A note-taking tool for networked thought with bidirectional links and daily notes.
-- [FridayOS 1.0](https://github.com/Robinson-AI-Lab/FridayOS1.0) - A deployable Markdown blueprint for organizing sources, tasks, knowledge, and reusable procedures in a local personal knowledge base.
-- [Dayora ChatGPT Journal Reader](https://www.dayora.ai/tools/chatgpt-journal-reader) - A free browser utility for saving selected user-role messages from ChatGPT exports as Markdown for a personal knowledge archive.
+- [FridayOS 1.0](https://github.com/Robinson-AI-Lab/FridayOS1.0) - A Markdown template for organizing sources, tasks, decisions, and reusable procedures in a local knowledge base.
+- [Dayora ChatGPT Journal Reader](https://www.dayora.ai/tools/chatgpt-journal-reader) - A browser tool for saving selected user messages from a ChatGPT export as Markdown.
 
 ## Wikis and Team Knowledge Bases
 
@@ -105,13 +105,13 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 
 ## AI Knowledge Assistants
 
-- [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 - [Dosu](https://dosu.dev) - An AI teammate that answers questions, triages issues, and maintains knowledge from your codebase and docs.
 - [Onyx](https://github.com/onyx-dot-app/onyx) - An open source AI assistant and enterprise search over your team's documents and apps (formerly Danswer).
 - [Khoj](https://github.com/khoj-ai/khoj) - A self-hostable AI second brain that searches and chats across your notes and documents.
 - [Glean](https://www.glean.com) - An enterprise search and AI assistant connected across workplace tools.
 - [Quivr](https://github.com/QuivrHQ/quivr) - An open source framework for building a personal, RAG-powered knowledge assistant.
 - [Guru](https://www.getguru.com) - An enterprise knowledge platform that surfaces verified answers in the tools where people work.
+- [Enhanciar](https://enhanciar.in) - A workplace assistant that cites answers from Slack, Gmail, Notion, and Google Drive and drafts replies for review.
 - [Zortex](https://zortex.me/en/install) - Connects AI agents to supported apps such as Google Drive and Slack and keeps a searchable copy of synced content in an encrypted local store.
 
 ## Retrieval-Augmented Generation
@@ -144,8 +144,8 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [Letta](https://github.com/letta-ai/letta) - An open source framework (formerly MemGPT) for building stateful agents with long-term memory.
 - [Graphiti](https://github.com/getzep/graphiti) - An open source framework for building temporally-aware knowledge graphs for agent memory.
 - [cognee](https://github.com/topoteretes/cognee) - An open source framework for building memory and knowledge graphs for AI agents from your data.
-- [MemoryBrain](https://memorybrain.ai/) - A hosted MCP memory service, in open beta with public sign-up, that ChatGPT and Claude share, where every note keeps its source and typed links to other notes.
-- [Screenpipe](https://screenpipe.com/) - Source-available desktop memory under the Screenpipe Commercial License, providing locally captured screen text and audio history through MCP and a local API for recall and work summaries; configured cloud features can transmit context off-device.
+- [MemoryBrain](https://memorybrain.ai/) - A hosted MCP service in limited beta that shares source-linked notes between ChatGPT and Claude.
+- [Screenpipe](https://screenpipe.com/) - A source-available tool for searching locally recorded screen text and audio through MCP or a local API, with optional cloud processing.
 
 ## Orchestration and Durable Execution
 
