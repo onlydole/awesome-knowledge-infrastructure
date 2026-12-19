@@ -49,6 +49,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [SiYuan](https://github.com/siyuan-note/siyuan) - A self-hosted, block-based personal knowledge management system.
 - [Joplin](https://github.com/laurent22/joplin) - An open source note and to-do app with end-to-end encryption and sync.
 - [Anytype](https://github.com/anyproto/anytype-ts) - A local-first, end-to-end encrypted workspace built on an object graph you fully own.
+- [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace built on the sources you collect, with answers cited to the exact page or timestamp.
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - An open source Notion alternative for notes, wikis, and projects with local data ownership.
 - [Trilium Notes](https://github.com/TriliumNext/Trilium) - A hierarchical note-taking application for building large personal knowledge bases.
 - [Org-roam](https://github.com/org-roam/org-roam) - A plain-text knowledge management system for Emacs Org-mode built on the Zettelkasten method.
