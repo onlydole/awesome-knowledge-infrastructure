@@ -146,6 +146,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [cognee](https://github.com/topoteretes/cognee) - An open source framework for building memory and knowledge graphs for AI agents from your data.
 - [MemoryBrain](https://memorybrain.ai/) - A hosted MCP service in limited beta that shares source-linked notes between ChatGPT and Claude.
 - [Screenpipe](https://screenpipe.com/) - A source-available tool for searching locally recorded screen text and audio through MCP or a local API, with optional cloud processing.
+- [ReMynd](https://remyndai.com) - A macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Orchestration and Durable Execution
 
