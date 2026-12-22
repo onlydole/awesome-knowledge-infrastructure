@@ -113,6 +113,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 - [Guru](https://www.getguru.com) - An enterprise knowledge platform that surfaces verified answers in the tools where people work.
 - [Enhanciar](https://enhanciar.in) - A workplace assistant that cites answers from Slack, Gmail, Notion, and Google Drive and drafts replies for review.
 - [Zortex](https://zortex.me/en/install) - Connects AI agents to supported apps such as Google Drive and Slack and keeps a searchable copy of synced content in an encrypted local store.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual evidence-based health knowledge base with a 2-level medical knowledge graph, 8-language search, 60 browser-private clinical calculators, 52 health quizzes, and a 12-tool zero-auth Remote MCP server.
 
 ## Retrieval-Augmented Generation
 
