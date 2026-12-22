@@ -140,6 +140,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 
 ## AI Memory and Context
 
+- [Firmlore](https://firmlore.tech) - A company memory over MCP that gives Claude and ChatGPT the rules, decisions and open files each person is allowed to see.
 - [Mem0](https://github.com/mem0ai/mem0) - An open source memory layer that gives AI agents persistent, personalized recall.
 - [Letta](https://github.com/letta-ai/letta) - An open source framework (formerly MemGPT) for building stateful agents with long-term memory.
 - [Graphiti](https://github.com/getzep/graphiti) - An open source framework for building temporally-aware knowledge graphs for agent memory.
