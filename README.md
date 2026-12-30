@@ -45,6 +45,7 @@ Curated by [Taylor Dolezal](https://github.com/onlydole), drawing on years of wo
 ## Personal Knowledge Management
 
 - [Obsidian](https://obsidian.md) - A local-first, Markdown-based knowledge base built on a graph of linked notes.
+- [Folia for Mac](https://www.foliapad.com/) - A Markdown notepad for linking files in an existing folder and reading reference material beside a draft.
 - [Logseq](https://github.com/logseq/logseq) - A privacy-first, open source outliner for networked note-taking and tasks.
 - [LocArk](https://locark.com/) - A local-first workspace for Markdown notes and saved passwords, with optional kanban boards and mind maps.
 - [SiYuan](https://github.com/siyuan-note/siyuan) - A self-hosted, block-based personal knowledge management system.
